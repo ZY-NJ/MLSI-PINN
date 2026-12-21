@@ -17,8 +17,7 @@ The model saves the parameter maps and reconstructed spectra to `outputs/inferen
 
 Zhang, Z., Li, Q., Yurchyshyn, V. B., Khaleghi, A., Yi, K., Wang, H., Cao, W., & Shen, B. (2026). [Physics-informed Neural Networks for Fast Multilayer Spectral Inversion of Hα 6562.8 Å and Ca II 8542.1 Å Spectra](https://doi.org/10.3847/1538-4365/aeb944). *The Astrophysical Journal Supplement Series* (ApJS), **287**, 59.
 
-<details>
-<summary>BibTeX</summary>
+### BibTeX
 
 ```bibtex
 @article{zhang2026mlsipinn,
@@ -34,8 +33,6 @@ Zhang, Z., Li, Q., Yurchyshyn, V. B., Khaleghi, A., Yi, K., Wang, H., Cao, W., &
   doi     = {10.3847/1538-4365/aeb944}
 }
 ```
-
-</details>
 
 ## License and credits
 
